@@ -22,3 +22,4 @@
 
 **Thursday, 20JAN2021:**
 * Flesh out/style live chat- Virginia
+* Begin on bonuses if time permits
