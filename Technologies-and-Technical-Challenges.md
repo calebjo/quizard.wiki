@@ -4,14 +4,12 @@ Quizard will be built with the MERN stack (MongoDB, Express, React, and Node). I
 * Express
 * MongoDB
 * WebSocket
+* Trivia API (https://trivia.willfry.co.uk/)
 * (anything else?)
 
 **Frontend:**
 * Node.js
 * React
-
-**API:**
-* Trivia API (https://trivia.willfry.co.uk/)
 
 **Anticipated technical challenges:**
 * Reading data from MongoDB database and organizing for display
